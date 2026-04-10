@@ -1,0 +1,33 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #0067a3;
+  color: white;
+
+  padding: 0 20px;
+  height: 55px;
+}
+
+.left {
+  display: flex;
+  gap: 20px;
+}
+
+.left span {
+  margin-right: 15px;
+}
+
+.right {
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    gap: 5px;
+  }
+}

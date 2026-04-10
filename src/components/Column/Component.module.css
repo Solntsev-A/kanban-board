@@ -1,0 +1,59 @@
+.column {
+  background: #ebecf0;
+  border-radius: 10px;
+  padding: 10px;
+  width: 280px;
+}
+
+.title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.task {
+  background: white;
+  border-radius: 5px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.task:hover {
+  background: #f4f5f7;
+}
+
+.taskLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.addButton {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #5e6c84;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  color: black;
+}
+
+.addButton:disabled {
+  color: #a0a0a0;
+  cursor: default;
+}
+
+.input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+@media (max-width: 768px) {
+  .column {
+    width: 95%;
+  }
+}

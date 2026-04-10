@@ -1,0 +1,64 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0067a3;
+  color: white;
+  padding: 0 20px;
+  height: 55px;
+}
+
+.userMenu {
+  position: relative;
+}
+
+.userTrigger {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+
+.arrow {
+  font-size: 14px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+
+  background: white;
+  color: black;
+  border-radius: 5px;
+  width: 120px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dropdownItem {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdownItem:hover {
+  background: #f4f5f7;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 16px;
+  }
+}
